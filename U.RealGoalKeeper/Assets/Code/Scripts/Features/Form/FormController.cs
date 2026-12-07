@@ -1,7 +1,5 @@
-using System;
 using System.Collections;
 using System.Linq;
-using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -175,20 +173,9 @@ public class FormController : MonoBehaviour, IFormControllable
     }
 
 
-    public async void Submit()
+    public void Submit()
     {
-        UserData data = new UserData
-        {
-            UID = Guid.NewGuid().ToString(),
-            userName = InputName.GetComponent<IFormInput>().GetValue()?.ToString(),
-            email = InputMail.GetComponent<IFormInput>().GetValue()?.ToString(),
-            phone = Cellphone.GetComponent<IFormInput>().GetValue()?.ToString(),
-            registrationDate = DateTime.UtcNow.ToString("o"),
-            score = ScoreManager.Instance != null ? ScoreManager.Instance.Score : 0
-        };
-
-        NetworkMonitor.Instance.CurrentAdapter.AddUserData(data);
-        await Task.Delay(200);
+        // TODO: persist the form data (UserData + NetworkMonitor adapter were never implemented).
     }
     
 }
