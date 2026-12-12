@@ -6111,7 +6111,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22ed5d3c1142b3d4f8adf4906070b277, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneName: Form
+  sceneName: White Box
 --- !u!1 &316203383
 GameObject:
   m_ObjectHideFlags: 0
@@ -13960,6 +13960,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -9114613336580585404, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 87296523e8f4a5e47aedd1bc8ca894f2, type: 2}
     - target: {fileID: -8679921383154817045, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
       propertyPath: m_LocalScale.x
       value: 6.19573
@@ -14012,6 +14016,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7040380976640244436, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e897fa50fd61c764b92ffb66d7da0b16, type: 2}
     - target: {fileID: -6104489362179724144, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
       propertyPath: m_LocalScale.x
       value: 100
@@ -14044,6 +14052,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 88473043755063419, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 87296523e8f4a5e47aedd1bc8ca894f2, type: 2}
     - target: {fileID: 919132149155446097, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
       propertyPath: m_Name
       value: Escenario
@@ -14103,6 +14115,14 @@ PrefabInstance:
     - target: {fileID: 4801442970571192075, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5069568203961664926, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 87296523e8f4a5e47aedd1bc8ca894f2, type: 2}
+    - target: {fileID: 5819760338920620234, guid: e06be249c854b6948b31cf078fa32e52, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14213,7 +14233,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -277539969, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 61d16851cf4dc4f46bc127a4455c75b2, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -18378,13 +18398,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   center: {fileID: 510313384}
   spt:
-  - {fileID: -277539969, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
-  - {fileID: 1203246553, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
-  - {fileID: 679896852, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
-  - {fileID: -352206884, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
-  - {fileID: -1539484922, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
-  - {fileID: -1333841297, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
-  - {fileID: 1383821494, guid: 21974f93bf26cd64091f971a8d2a18e7, type: 3}
+  - {fileID: 21300000, guid: 61d16851cf4dc4f46bc127a4455c75b2, type: 3}
 --- !u!1 &858164580
 GameObject:
   m_ObjectHideFlags: 0
@@ -48096,5 +48110,5 @@ SceneRoots:
   - {fileID: 413940128}
   - {fileID: 1445619049}
   - {fileID: 1338192650}
-  - {fileID: 1107595244}
   - {fileID: 507667341}
+  - {fileID: 1107595244}
